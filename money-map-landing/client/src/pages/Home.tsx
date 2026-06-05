@@ -3,6 +3,10 @@ import { Card } from "@/components/ui/card";
 import { ArrowRight, Check, TrendingUp, BarChart3, Target, Lightbulb, Download, Share2, Zap, Lock, Eye, Cloud } from "lucide-react";
 import { useState } from "react";
 
+/** Direct-download link to the Money Map Android APK (hosted on Google Drive). */
+const APK_DOWNLOAD_URL =
+  "https://drive.google.com/uc?export=download&id=1KR8gib6eWlhzEWYEVe3A_tfTypcplgop";
+
 /**
  * Money Map Landing Page
  * Design: Modern Fintech Minimalism with Warm Teal Accents
@@ -117,6 +121,12 @@ export default function Home() {
             <span className="font-semibold text-lg text-foreground">Money Map</span>
           </div>
 
+          <Button asChild size="sm">
+            <a href={APK_DOWNLOAD_URL} download>
+              <Download className="w-4 h-4" />
+              Download APK
+            </a>
+          </Button>
         </div>
       </nav>
 
@@ -137,7 +147,14 @@ export default function Home() {
                 </p>
               </div>
 
-
+              <div className="flex flex-col sm:flex-row gap-4">
+                <Button asChild size="lg" className="text-base">
+                  <a href={APK_DOWNLOAD_URL} download>
+                    <Download className="w-5 h-5" />
+                    Download for Android
+                  </a>
+                </Button>
+              </div>
 
               {/* Trust Indicators */}
               <div className="flex items-center gap-6 pt-8 border-t border-border">
@@ -482,6 +499,12 @@ export default function Home() {
             </p>
           </div>
 
+          <Button asChild size="lg" className="text-base">
+            <a href={APK_DOWNLOAD_URL} download>
+              <Download className="w-5 h-5" />
+              Download for Android
+            </a>
+          </Button>
         </div>
       </section>
 
